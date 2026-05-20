@@ -1,0 +1,4 @@
+repository "learn_2d@tj_w7722@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"

@@ -1,0 +1,5 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgba(255, 244, 244, 0); width: 100%; height: 100%; -unity-font-style: bold; font-size: 30px; -unity-text-align: middle-center;">
+        <ui:Label tabindex="-1" parse-escape-sequences="true" display-tooltip-when-elided="true" name="counterlabel" text="剩余敌人：" style="width: 100%; height: 100%; -unity-font: url(&quot;project://database/Assets/Fonts/SourceHanSansSC-VF.ttf?fileID=12800000&amp;guid=994fd4eaa82e5174387eb5ea5a4ef042&amp;type=3#SourceHanSansSC-VF&quot;); -unity-font-definition: initial;" />
+    </ui:VisualElement>
+</ui:UXML>

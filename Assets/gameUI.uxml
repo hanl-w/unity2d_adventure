@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="NPCDialogue" src="project://database/Assets/NPCDialogue.uxml?fileID=9197481963319205126&amp;guid=e0e1d1a503a47a6498ae9338b30452c1&amp;type=3#NPCDialogue" />
+    <ui:Template name="endscreen" src="project://database/Assets/endscreen.uxml?fileID=9197481963319205126&amp;guid=8502d322767a53946957d1f83ac009c3&amp;type=3#endscreen" />
+    <ui:Template name="enemycounter" src="project://database/Assets/enemycounter.uxml?fileID=9197481963319205126&amp;guid=d13ea064109aa3c4dbe5110cd4645605&amp;type=3#enemycounter" />
+    <ui:VisualElement name="Healthbar" style="flex-grow: 1; background-image: none;">
+        <ui:VisualElement name="HealthBarBackground" style="flex-grow: 0; background-image: url(&quot;project://database/Assets/UnityTechnologies/StarterAsset/Art/Ruby/UI/UIHealthFrame.png?fileID=21300000&amp;guid=e04807cd45105ec409b00463fe6ab7b1&amp;type=3#UIHealthFrame&quot;); width: 475px; height: 195px; -unity-background-scale-mode: scale-to-fit;">
+            <ui:VisualElement name="CharacterPortrait" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UnityTechnologies/StarterAsset/Art/Ruby/UI/CharacterPortrait.png?fileID=21300000&amp;guid=374193bc7008fa34ab9b2bbca376937b&amp;type=3#CharacterPortrait&quot;); -unity-background-scale-mode: scale-to-fit; position: absolute; height: 168px; width: 254px; justify-content: center;">
+                <ui:VisualElement name="HealthbarContainer" style="flex-grow: 1; position: absolute; height: 68px; top: 58px; width: 234px; left: 199px; background-image: none; -unity-background-scale-mode: scale-to-fit;">
+                    <ui:VisualElement name="healthbar" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UnityTechnologies/StarterAsset/Art/Ruby/UI/UIHealthBar.png?fileID=21300000&amp;guid=be3322f3a1dbc6e44b25b63f3bb91e16&amp;type=3#UIHealthBar&quot;);" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:Instance template="NPCDialogue" name="NPCdialogue" style="position: absolute; left: 10%; top: 70%; right: 10%; bottom: 0%;" />
+    <ui:Instance template="endscreen" name="endscreen" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0;" />
+    <ui:Instance template="enemycounter" name="enemycounter" style="position: absolute; top: 4%; left: 90%; height: 3%; width: 7%; right: 10%; bottom: 90%;" />
+</ui:UXML>
